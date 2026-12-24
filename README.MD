@@ -43,17 +43,7 @@ myvenv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-### 3. Node.js & AI Tutor Setup (Optional local LLM helper)
-```bash
-# Install Node.js dependencies
-npm install
 
-# Start the interactive B.Pharm AI Tutor server
-node server.js
-```
-*Access the AI Tutor interface at `http://127.0.0.1:3000` in your web browser. (Note: Requires a running local [Ollama](https://ollama.com/) instance with `llama3.2` model).*
-
----
 
 ## 📁 Repository Structure
 
@@ -64,9 +54,7 @@ biopharma-curriculum/
 ├── data/
 │   └── drug200.csv        # Kaggle Drug Classification dataset (200 patient records)
 ├── lab.py                 # Applied ML Lab: Decision Tree Drug Classifier using scikit-learn
-├── server.js              # Express.js server providing an AI RAG Tutor for lecture notes
 ├── requirements.txt       # Python package dependencies (pandas, scikit-learn, numpy, etc.)
-├── package.json           # Node.js project configurations
 └── README.MD              # Course guide and comprehensive learning resource
 ```
 

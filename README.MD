@@ -23,7 +23,6 @@ This curriculum bridges foundational computer science concepts with real-world p
 
 ### 1. Prerequisites
 - **Python 3.10+**
-- **Node.js 18+** (Required only for the local AI Tutor web app)
 
 ### 2. Python Environment Setup
 Clone or navigate to the repository directory and run:
